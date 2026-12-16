@@ -1,6 +1,6 @@
-# Aerial-AVS (formerly Geo-AVS)
+# Aerial-AVS
 
-**Release status.** The manuscript is titled *Aerial-AVS: Auto-Vocabulary Segmentation of Aerial Point Clouds*. The code below documents the earlier Geo-AVS research pipeline. The manuscript's zero-shot pipeline uses frozen RAM++ for multi-scale vocabulary discovery and SAM 3 for full-image localization, followed by calibrated point--region fusion without training on target point annotations. The scripts for the exact manuscript configuration and evaluation records are being consolidated; the earlier VLM/QFE pipeline is not a verified end-to-end reproduction of that configuration. The repository URL remains `bacriyoung/geo-avs`.
+**Release status.** The manuscript is titled *Aerial-AVS: Auto-Vocabulary Segmentation of Aerial Point Clouds*. The code below documents the earlier Geo-AVS research pipeline. The manuscript's zero-shot pipeline uses frozen RAM++ for multi-scale vocabulary discovery and SAM 3 for full-image localization, followed by calibrated point--region fusion without training on target point annotations. The scripts for the exact manuscript configuration and evaluation records are being consolidated; the earlier VLM/QFE pipeline is not a verified end-to-end reproduction of that configuration. The repository URL is `bacriyoung/Aerial-AVS`.
 
 
 The earlier Geo-AVS research codebase contains several variants for UAV-oriented auto-vocabulary 3D semantic segmentation. The manuscript uses the zero-shot setting described above.
@@ -163,4 +163,3 @@ This repository is an actively consolidated research code release. It is meant
 to provide the code used for our Geo-AVS experiments and ablations, rather than
 to serve as a packaged benchmark framework.
 
-For a Chinese, step-by-step guide, see `docs/USAGE_CN.md`.
