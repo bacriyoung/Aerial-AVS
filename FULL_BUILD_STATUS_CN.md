@@ -1,5 +1,7 @@
 # Geo-AVS 满血版补齐状态
 
+> **版本说明：**本文件记录早期 Geo-AVS 研究代码的构建状态，不代表当前 Aerial-AVS 论文的完整复现。论文采用冻结 RAM++ 和 SAM 3 的 zero-shot 流程，当前公开范围见 [Aerial-AVS 版本说明](AERIAL_AVS_RELEASE.md)。
+
 本文件对照 `Geo_AVS_full_build_plan_review_20260616.txt` 记录当前仓库补齐情况。
 
 | 指导意见缺口 | 当前实现 | 关键文件 |
@@ -20,4 +22,3 @@
 1. 若要在论文中声明 “VLM AutoVoc”，主实验必须使用真实 Qwen2.5-VL 或同级 VLM 权重，而不是 fallback captioner。
 2. 若要声明 “SPT/EZ-SP partition”，需要实际导入 upstream partition 输出；当前主结果使用的是可控的 voxel superpoint token。
 3. SensatUrban、DALES、S3DIS、ScanNet、SemanticKITTI 只有在具备图像-点云配对和投影关系时，才能作为完整多模态 Geo-AVS 数据集；否则只能作为退化/补充实验。
-
