@@ -108,7 +108,7 @@ def main() -> None:
     parser.add_argument(
         "--bert-path",
         type=Path,
-        default=Path("/home/work/research/geo_avs/assets/bert-base-uncased"),
+        default=Path("/home/work/research/aerial_avs/assets/bert-base-uncased"),
     )
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--dense-dir", type=Path, required=True)

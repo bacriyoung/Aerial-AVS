@@ -14,7 +14,7 @@ from pathlib import Path
 import numpy as np
 
 
-ROOT = Path("/home/work/research/geo_avs")
+ROOT = Path("/home/work/research/aerial_avs")
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts"), str(ROOT / "operations/v47")]
 from evaluate_v47_protocol_sensitivity import confusion, scores  # noqa: E402
 from v28_s9_anchors import anchors  # noqa: E402

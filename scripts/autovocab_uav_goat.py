@@ -23,8 +23,8 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from benchmark_uavscenes_geo_fusion import find_frame, majority_by_segment, voxel_superpoints  # noqa: E402
-from geo_avs.geometry import build_knn_edges, compute_superpoint_geometry  # noqa: E402
-from geo_avs.projection import project_points_x_forward  # noqa: E402
+from aerial_avs.geometry import build_knn_edges, compute_superpoint_geometry  # noqa: E402
+from aerial_avs.projection import project_points_x_forward  # noqa: E402
 
 
 REMOTE_VOCAB = [
@@ -484,8 +484,8 @@ def plot_metrics(report: Dict, out_dir: Path) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dataset-root", default="/home/work/research/datasets/UAVScenes/extracted")
-    parser.add_argument("--clip-checkpoint", default="/home/work/research/geo_avs/models/ViT-B-32.pt")
-    parser.add_argument("--out-dir", default="/home/work/research/geo_avs/results/autovocab_validation")
+    parser.add_argument("--clip-checkpoint", default="/home/work/research/aerial_avs/models/ViT-B-32.pt")
+    parser.add_argument("--out-dir", default="/home/work/research/aerial_avs/results/autovocab_validation")
     parser.add_argument("--frames", nargs="+", default=[
         "interval5_AMtown01:40",
         "interval5_AMtown02:40",

@@ -9,9 +9,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from geo_avs.autovoc.caption2tag import CaptionTagger, flatten_caption_value  # noqa: E402
-from geo_avs.evidence import SegEarthEvidenceAdapter, build_prompts, save_evidence  # noqa: E402
-from geo_avs.uavscenes.frame_index import frame_key_from_image  # noqa: E402
+from aerial_avs.autovoc.caption2tag import CaptionTagger, flatten_caption_value  # noqa: E402
+from aerial_avs.evidence import SegEarthEvidenceAdapter, build_prompts, save_evidence  # noqa: E402
+from aerial_avs.uavscenes.frame_index import frame_key_from_image  # noqa: E402
 
 
 def read_image_list(path: str | Path) -> list[Path]:
@@ -63,7 +63,7 @@ def main() -> None:
     parser.add_argument("--autovoc-json", default="")
     parser.add_argument("--segearth-root", default="")
     parser.add_argument("--sam3-checkpoint", default="weights/sam3/sam3.pt")
-    parser.add_argument("--out-dir", default="cache/geo_avs/evidence/uavscenes_100")
+    parser.add_argument("--out-dir", default="cache/aerial_avs/evidence/uavscenes_100")
     parser.add_argument("--max-terms", type=int, default=12)
     parser.add_argument("--device", default="cuda")
     parser.add_argument("--confidence-threshold", type=float, default=0.1)

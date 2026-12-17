@@ -18,5 +18,5 @@ GROUPS={
  20:['sedan','car','suv','mpv','hatchback','station wagon'],24:['truck','lorry','cargo truck']
 }
 def anchors():
- from geo_avs.map_anchor.evidence import clean_term
+ from aerial_avs.map_anchor.evidence import clean_term
  return {clean_term(t):cid for cid,terms in GROUPS.items() for t in terms}

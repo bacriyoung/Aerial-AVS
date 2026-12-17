@@ -25,8 +25,8 @@ from benchmark_uavscenes_geo_fusion import (  # noqa: E402
     train_edge_gate,
     voxel_superpoints,
 )
-from geo_avs.geometry import compute_superpoint_geometry  # noqa: E402
-from geo_avs.projection import project_points_x_forward  # noqa: E402
+from aerial_avs.geometry import compute_superpoint_geometry  # noqa: E402
+from aerial_avs.projection import project_points_x_forward  # noqa: E402
 
 
 TRAIN_SPECS = [
@@ -275,9 +275,9 @@ semantic transfer.
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--report", default="/home/work/research/geo_avs/results/uav_goat_benchmark.json")
+    parser.add_argument("--report", default="/home/work/research/aerial_avs/results/uav_goat_benchmark.json")
     parser.add_argument("--dataset-root", default="/home/work/research/datasets/UAVScenes/extracted")
-    parser.add_argument("--out-dir", default="/home/work/research/geo_avs/results/validation_package")
+    parser.add_argument("--out-dir", default="/home/work/research/aerial_avs/results/validation_package")
     parser.add_argument("--scene", default="interval5_HKisland02")
     parser.add_argument("--frame-index", type=int, default=40)
     args = parser.parse_args()

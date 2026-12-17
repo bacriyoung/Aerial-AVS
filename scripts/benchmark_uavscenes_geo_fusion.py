@@ -16,8 +16,8 @@ from torch import nn
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from geo_avs.geometry import build_knn_edges, compute_superpoint_geometry
-from geo_avs.projection import project_points_x_forward
+from aerial_avs.geometry import build_knn_edges, compute_superpoint_geometry
+from aerial_avs.projection import project_points_x_forward
 
 
 VOID_COLOR = 0

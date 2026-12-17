@@ -20,8 +20,8 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from benchmark_uavscenes_geo_fusion import find_frame, majority_by_segment, voxel_superpoints  # noqa: E402
-from geo_avs.geometry import build_knn_edges, compute_superpoint_geometry, segment_mean  # noqa: E402
-from geo_avs_rgb_pcloud_uavscenes import load_ply_crop, map_name_for_scene, transform_points  # noqa: E402
+from aerial_avs.geometry import build_knn_edges, compute_superpoint_geometry, segment_mean  # noqa: E402
+from aerial_avs_rgb_pcloud_uavscenes import load_ply_crop, map_name_for_scene, transform_points  # noqa: E402
 
 
 DEFAULT_FRAMES = [
@@ -699,7 +699,7 @@ def visualize(frame: Dict, result: Dict, out_dir: Path) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dataset-root", default="/home/work/research/datasets/UAVScenes/extracted")
-    parser.add_argument("--out-dir", default="/home/work/research/geo_avs/results/geo_growsp_uav")
+    parser.add_argument("--out-dir", default="/home/work/research/aerial_avs/results/geo_growsp_uav")
     parser.add_argument("--pcloud-root", default="/home/work/research/datasets/UAVScenes/extracted/terra_3dmap_pointcloud_mesh/terra_3dmap_pointcloud_mesh")
     parser.add_argument("--frames", nargs="+", default=DEFAULT_FRAMES)
     parser.add_argument("--rgb-source", choices=["none", "map"], default="none")

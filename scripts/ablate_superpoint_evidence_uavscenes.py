@@ -19,10 +19,10 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from benchmark_uavscenes_geo_fusion import find_frame, majority_by_segment, voxel_superpoints  # noqa: E402
-from geo_avs.geometry import compute_superpoint_geometry, segment_mean  # noqa: E402
-from geo_avs.projection import project_points_x_forward  # noqa: E402
-from geo_avs_final_uavscenes import hungarian_metrics  # noqa: E402
-from geo_avs_sam3_uavscenes import (  # noqa: E402
+from aerial_avs.geometry import compute_superpoint_geometry, segment_mean  # noqa: E402
+from aerial_avs.projection import project_points_x_forward  # noqa: E402
+from aerial_avs_final_uavscenes import hungarian_metrics  # noqa: E402
+from aerial_avs_sam3_uavscenes import (  # noqa: E402
     CLASS_GROUPS,
     compact_labels,
     packed_rgb,
@@ -306,7 +306,7 @@ def plot(report: Dict, out_dir: Path) -> None:
     ax.set_ylim(0, 1)
     ax.grid(axis="y", alpha=0.25)
     ax.set_ylabel("Point-level Hungarian mIoU")
-    ax.set_title("Does superpoint tokenization help Geo-AVS evidence lifting?")
+    ax.set_title("Does superpoint tokenization help Aerial-AVS evidence lifting?")
     fig.tight_layout()
     fig.savefig(out_dir / "superpoint_ablation_miou.png", dpi=220)
     plt.close(fig)
@@ -380,7 +380,7 @@ def main() -> None:
     parser.add_argument("--dataset-root", default="/home/work/research/datasets/UAVScenes/extracted")
     parser.add_argument("--segearth-root", default="/home/work/research/upstreams_full/sources/SegEarth-OV-3-main")
     parser.add_argument("--checkpoint", default="weights/sam3/sam3.pt")
-    parser.add_argument("--out-dir", default="/home/work/research/geo_avs/results/superpoint_integration_ablation")
+    parser.add_argument("--out-dir", default="/home/work/research/aerial_avs/results/superpoint_integration_ablation")
     parser.add_argument("--frames", nargs="+", default=["interval5_AMtown01:1295", "interval5_AMvalley01:1130"])
     parser.add_argument("--frames-file", default="")
     parser.add_argument("--target-superpoints", type=int, nargs="+", default=[180, 420, 800])

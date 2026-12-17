@@ -17,7 +17,7 @@ def main() -> None:
     args = parser.parse_args()
 
     root = Path(args.result_dir)
-    report = json.loads((root / "geo_avs_qfe_autovoc_report.json").read_text(encoding="utf-8"))
+    report = json.loads((root / "aerial_avs_qfe_autovoc_report.json").read_text(encoding="utf-8"))
     openv = json.loads((root / "open_vocab_eval.json").read_text(encoding="utf-8"))
     mean = report["mean"]
 
@@ -27,7 +27,7 @@ def main() -> None:
     fig, ax = plt.subplots(figsize=(7.2, 5.0))
     ax.barh(terms, frames, color="#2f6f6d")
     ax.set_xlabel("Frames selected / 100")
-    ax.set_title("Geo-AVS Auto Vocabulary Frequency on UAVScenes")
+    ax.set_title("Aerial-AVS Auto Vocabulary Frequency on UAVScenes")
     ax.grid(axis="x", alpha=0.25)
     fig.tight_layout()
     fig.savefig(root / "autovoc_frequency.png", dpi=220)

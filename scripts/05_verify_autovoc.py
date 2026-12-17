@@ -10,8 +10,8 @@ import torch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from geo_avs.autovoc.caption2tag import CaptionTagger, flatten_caption_value  # noqa: E402
-from geo_avs.autovoc.vocabulary_verification import verify_vocabulary  # noqa: E402
+from aerial_avs.autovoc.caption2tag import CaptionTagger, flatten_caption_value  # noqa: E402
+from aerial_avs.autovoc.vocabulary_verification import verify_vocabulary  # noqa: E402
 
 
 def torch_load(path: Path):
@@ -26,7 +26,7 @@ def main() -> None:
     parser.add_argument("--autovoc-json", required=True)
     parser.add_argument("--qfe-dir", required=True)
     parser.add_argument("--top-k", type=int, default=8)
-    parser.add_argument("--out", default="cache/geo_avs/uavscenes_verified_autovoc_100.json")
+    parser.add_argument("--out", default="cache/aerial_avs/uavscenes_verified_autovoc_100.json")
     args = parser.parse_args()
 
     raw = json.loads(Path(args.autovoc_json).read_text(encoding="utf-8"))

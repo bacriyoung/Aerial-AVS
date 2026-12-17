@@ -11,7 +11,7 @@ import torch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from geo_avs.evaluation import hungarian_metrics, lexical_tpss_score, open_vocab_summary  # noqa: E402
+from aerial_avs.evaluation import hungarian_metrics, lexical_tpss_score, open_vocab_summary  # noqa: E402
 
 
 def torch_load(path: Path):

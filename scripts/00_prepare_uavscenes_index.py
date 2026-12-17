@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from geo_avs.uavscenes.frame_index import find_images, frame_key_from_image  # noqa: E402
+from aerial_avs.uavscenes.frame_index import find_images, frame_key_from_image  # noqa: E402
 
 
 def main() -> None:

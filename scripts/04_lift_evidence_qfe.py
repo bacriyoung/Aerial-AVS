@@ -10,8 +10,8 @@ import torch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from geo_avs.evidence import load_evidence  # noqa: E402
-from geo_avs.lifting.evidence_lifting import lift_score_maps  # noqa: E402
+from aerial_avs.evidence import load_evidence  # noqa: E402
+from aerial_avs.lifting.evidence_lifting import lift_score_maps  # noqa: E402
 
 
 def torch_load(path: Path):
@@ -25,7 +25,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--evidence-dir", required=True)
     parser.add_argument("--superpoint-dir", required=True)
-    parser.add_argument("--out-dir", default="cache/geo_avs/qfe/voxel_100")
+    parser.add_argument("--out-dir", default="cache/aerial_avs/qfe/voxel_100")
     args = parser.parse_args()
 
     out_dir = Path(args.out_dir)

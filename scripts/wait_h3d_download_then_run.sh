@@ -2,8 +2,8 @@
 set -euo pipefail
 
 ROOT="${H3D_ROOT:-/home/work/research/datasets/Hessigheim_Benchmark}"
-GEO_ROOT="${GEO_AVS_ROOT:-/home/work/research/geo_avs}"
-OUT="${H3D_OUT:-/home/work/research/geo_avs/results/h3d_geo_avs_qfe_full_lidar}"
+GEO_ROOT="${AERIAL_AVS_ROOT:-/home/work/research/aerial_avs}"
+OUT="${H3D_OUT:-/home/work/research/aerial_avs/results/h3d_aerial_avs_qfe_full_lidar}"
 LOG="${H3D_MONITOR_LOG:-/home/work/research/datasets/Hessigheim_Benchmark/h3d_wait_and_run.log}"
 SLEEP_SEC="${H3D_WAIT_SLEEP:-300}"
 
@@ -43,7 +43,7 @@ PY
 done
 
 mkdir -p "$OUT"
-python3 scripts/geo_avs_h3d_pseudo_ortho.py \
+python3 scripts/aerial_avs_h3d_pseudo_ortho.py \
   --out-dir "$OUT" \
   --max-points 250000 \
   --max-image-size 768 \

@@ -37,9 +37,9 @@ def main() -> None:
     parser.add_argument("--rank", type=int, required=True)
     args = parser.parse_args()
     sys.path[:0] = [str(args.root), str(args.root / "scripts"), str(args.source)]
-    from export_geo_avs_qwen_autovoc_qfe_preds import load_frame_nogt
+    from export_aerial_avs_qwen_autovoc_qfe_preds import load_frame_nogt
     from ablate_superpoint_evidence_uavscenes import build_class_score_maps, point_logits_from_maps
-    from search_geo_avs_innovations import build_evidence_variants
+    from search_aerial_avs_innovations import build_evidence_variants
     from sam3 import build_sam3_image_model
     from sam3.model.sam3_image_processor import Sam3Processor
 

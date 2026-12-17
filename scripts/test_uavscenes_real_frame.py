@@ -13,10 +13,10 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from geo_avs.attention import GeoGatedCrossAttention
-from geo_avs.geometry import build_knn_edges, compute_superpoint_geometry, segment_mean
-from geo_avs.losses import topology_smoothness_loss, tpss_loss
-from geo_avs.projection import project_points_x_forward, sample_feature_map
+from aerial_avs.attention import GeoGatedCrossAttention
+from aerial_avs.geometry import build_knn_edges, compute_superpoint_geometry, segment_mean
+from aerial_avs.losses import topology_smoothness_loss, tpss_loss
+from aerial_avs.projection import project_points_x_forward, sample_feature_map
 
 
 def load_txt_array(path: Path, dtype=np.float32) -> np.ndarray:

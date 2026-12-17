@@ -12,8 +12,8 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from geo_avs.autovoc.caption2tag import CleanCaptionTagger  # noqa: E402
-from geo_avs.autovoc.vlm_captioner import CLEAN_AUTOVOC_PROMPT, CaptionerConfig, VLMCaptioner  # noqa: E402
+from aerial_avs.autovoc.caption2tag import CleanCaptionTagger  # noqa: E402
+from aerial_avs.autovoc.vlm_captioner import CLEAN_AUTOVOC_PROMPT, CaptionerConfig, VLMCaptioner  # noqa: E402
 
 
 def crop_views(image: Image.Image, mode: str) -> list[tuple[str, Image.Image]]:

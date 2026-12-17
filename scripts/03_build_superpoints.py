@@ -11,8 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from geo_avs.superpoints import build_voxel_superpoints, save_superpoints  # noqa: E402
-from search_geo_avs_innovations import load_frame  # noqa: E402
+from aerial_avs.superpoints import build_voxel_superpoints, save_superpoints  # noqa: E402
+from search_aerial_avs_innovations import load_frame  # noqa: E402
 
 
 def read_frames(path: str | Path) -> list[str]:
@@ -26,7 +26,7 @@ def main() -> None:
     parser.add_argument("--method", choices=["voxel", "growsp", "spt", "ezsp"], default="voxel")
     parser.add_argument("--target-superpoints", type=int, default=420)
     parser.add_argument("--voxel-size", type=float, default=0.0)
-    parser.add_argument("--out-dir", default="cache/geo_avs/superpoints/voxel_100")
+    parser.add_argument("--out-dir", default="cache/aerial_avs/superpoints/voxel_100")
     args = parser.parse_args()
 
     if args.method != "voxel":

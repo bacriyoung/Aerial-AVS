@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-ROOT_DIR=${ROOT_DIR:-/home/work/research/geo_avs}
+ROOT_DIR=${ROOT_DIR:-/home/work/research/aerial_avs}
 DATASET_ROOT=${DATASET_ROOT:-/home/work/research/datasets/UAVScenes/extracted}
 SEGEARTH_ROOT=${SEGEARTH_ROOT:-/home/work/research/upstreams_full/sources/SegEarth-OV-3-main}
 SAM3_CKPT=${SAM3_CKPT:-weights/sam3/sam3.pt}
